@@ -1,29 +1,12 @@
-# Descrición
+# IABasicaMatematicas
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+## Escena nueva: MiEscena
+- **Jugador:** el aldeano, controlado con las flechas/WASD mediante
+  `VillagerDrive` (como en tu escena).
+- **NPC:** el cerdo, con el nuevo script `NPCPatrol`.
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+## Cambios realizados
+- Nueva escena `MiEscena`.
+- Nuevo script `NPCPatrol.cs`: el NPC patrulla entre
+  waypoints rotando con `Quaternion.Slerp` y, si el jugador se acerca a
+  menos de `chaseDistance`, lo persigue. Si se aleja, retoma la patrulla.
